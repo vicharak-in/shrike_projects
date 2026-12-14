@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="100%" style="background:#0c0a09;border-radius:12px;font-family:'Segoe UI',system-ui,sans-serif;">
+<text x="40" y="34" fill="#fff8ec" font-size="18" font-weight="700">Area vs. Latency Trade-off: Execution Clock Cycles (Log₁₀ Scale)</text>
+<text x="40" y="54" fill="#a8a29e" font-size="12">Measured in Icarus Verilog for A=100, B=25 (ADD/MUL) and A=100, B=3 (DIV) @ 25 MHz (40 ns/cycle)</text>
+<line x1="75" y1="315.0" x2="880" y2="315.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="319.0" fill="#a8a29e" font-size="11" text-anchor="end">1</text>
+<line x1="75" y1="257.9" x2="880" y2="257.9" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="261.9" fill="#a8a29e" font-size="11" text-anchor="end">10</text>
+<line x1="75" y1="200.7" x2="880" y2="200.7" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="204.7" fill="#a8a29e" font-size="11" text-anchor="end">100</text>
+<line x1="75" y1="143.6" x2="880" y2="143.6" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="147.6" fill="#a8a29e" font-size="11" text-anchor="end">1000</text>
+<line x1="75" y1="86.4" x2="880" y2="86.4" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="90.4" fill="#a8a29e" font-size="11" text-anchor="end">10000</text>
+<rect x="118.6" y="306.4" width="34" height="8.6" rx="4" fill="#60a5fa" opacity="0.9"/>
+<text x="135.6" y="300.4" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">1</text>
+<rect x="158.6" y="219.7" width="34" height="95.3" rx="4" fill="#e9b47c" opacity="0.9"/>
+<text x="175.6" y="213.7" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">33</text>
+<rect x="198.6" y="219.7" width="34" height="95.3" rx="4" fill="#f472b6" opacity="0.9"/>
+<text x="215.6" y="213.7" fill="#f472b6" font-size="11" font-weight="700" text-anchor="middle">33</text>
+<text x="175.6" y="339" fill="#fff8ec" font-size="12" font-weight="600" text-anchor="middle">ALU V2 (32b Parallel)</text>
+<rect x="319.9" y="266.5" width="34" height="48.5" rx="4" fill="#60a5fa" opacity="0.9"/>
+<text x="336.9" y="260.5" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">5</text>
+<rect x="359.9" y="198.3" width="34" height="116.7" rx="4" fill="#e9b47c" opacity="0.9"/>
+<text x="376.9" y="192.3" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">78</text>
+<rect x="399.9" y="166.4" width="34" height="148.6" rx="4" fill="#f472b6" opacity="0.9"/>
+<text x="416.9" y="160.4" fill="#f472b6" font-size="11" font-weight="700" text-anchor="middle">282</text>
+<text x="376.9" y="339" fill="#fff8ec" font-size="12" font-weight="600" text-anchor="middle">ALU V3 (8b Byte-Serial)</text>
+<rect x="521.1" y="219.7" width="34" height="95.3" rx="4" fill="#60a5fa" opacity="0.9"/>
+<text x="538.1" y="213.7" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">33</text>
+<rect x="561.1" y="180.2" width="34" height="134.8" rx="4" fill="#e9b47c" opacity="0.9"/>
+<text x="578.1" y="174.2" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">162</text>
+<rect x="601.1" y="117.6" width="34" height="197.4" rx="4" fill="#f472b6" opacity="0.9"/>
+<text x="618.1" y="111.6" fill="#f472b6" font-size="11" font-weight="700" text-anchor="middle">2018</text>
+<text x="578.1" y="339" fill="#fff8ec" font-size="12" font-weight="600" text-anchor="middle">ALU V4 (1b Bit-Serial)</text>
+<rect x="722.4" y="168.4" width="34" height="146.6" rx="4" fill="#60a5fa" opacity="0.9"/>
+<text x="739.4" y="162.4" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">260</text>
+<rect x="762.4" y="95.7" width="34" height="219.3" rx="4" fill="#e9b47c" opacity="0.9"/>
+<text x="779.4" y="89.7" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">4868</text>
+<rect x="802.4" y="82.4" width="34" height="232.6" rx="4" fill="#f472b6" opacity="0.9"/>
+<text x="819.4" y="76.4" fill="#f472b6" font-size="11" font-weight="700" text-anchor="middle">8324</text>
+<text x="779.4" y="339" fill="#fff8ec" font-size="12" font-weight="600" text-anchor="middle">ALU V5 (1b + 4k BRAM)</text>
+<rect x="620" y="22" width="12" height="12" rx="2" fill="#60a5fa"/>
+<text x="638" y="32" fill="#efe7da" font-size="11">ADD</text>
+<rect x="695" y="22" width="12" height="12" rx="2" fill="#e9b47c"/>
+<text x="713" y="32" fill="#efe7da" font-size="11">MUL</text>
+<rect x="770" y="22" width="12" height="12" rx="2" fill="#f472b6"/>
+<text x="788" y="32" fill="#efe7da" font-size="11">DIV</text>
+</svg>

@@ -1,0 +1,19 @@
+name: alu32_bram_slice
+author: Rick Ghosh
+github: riCk97306
+boards:
+  - shrike-lite
+uses_fpga: true
+tags:
+  - alu
+  - 32-bit
+  - bram
+  - bit-serial
+  - spi
+  - verilog
+  - rp2040
+description: >
+  32-bit hardware ALU (11 ops including 32x32->64 MUL and 32/32 restoring DIV)
+  over a 72-bit RP2040 SPI bus on Shrike-Lite. Uses a 4k BRAM bit-slice
+  architecture ({HI, LO, B, A} in BRAM0 512x8) with a merged SPI-ALU FSM,
+  reducing ForgeFPGA usage to 41/140 CLBs (29.29%) and 229 LUT5s at 32.484 MHz.

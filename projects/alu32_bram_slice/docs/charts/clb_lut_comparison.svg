@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="100%" style="background:#0c0a09;border-radius:12px;font-family:'Segoe UI',system-ui,sans-serif;">
+<text x="40" y="34" fill="#fff8ec" font-size="18" font-weight="700">FPGA Fabric Resource Utilization (Renesas ForgeFPGA SLG47910V)</text>
+<text x="40" y="54" fill="#a8a29e" font-size="12">Post-Route PNR Results · Max Capacity: 1,120 LUT5s · 140 Logic CLBs · 1,120 CLB FFs · 8× 4k BRAMs</text>
+<rect x="600" y="22" width="12" height="12" rx="2" fill="#e9b47c"/>
+<text x="618" y="32" fill="#efe7da" font-size="11">CLB LUT5s</text>
+<rect x="710" y="22" width="12" height="12" rx="2" fill="#4ade80"/>
+<text x="728" y="32" fill="#efe7da" font-size="11">Logic CLBs (of 140)</text>
+<rect x="820" y="22" width="12" height="12" rx="2" fill="#60a5fa"/>
+<text x="838" y="32" fill="#efe7da" font-size="11">Total FFs</text>
+<line x1="75" y1="345.0" x2="880" y2="345.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="349.0" fill="#a8a29e" font-size="11" text-anchor="end">0</text>
+<line x1="75" y1="291.0" x2="880" y2="291.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="295.0" fill="#a8a29e" font-size="11" text-anchor="end">150</text>
+<line x1="75" y1="237.0" x2="880" y2="237.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="241.0" fill="#a8a29e" font-size="11" text-anchor="end">300</text>
+<line x1="75" y1="183.0" x2="880" y2="183.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="187.0" fill="#a8a29e" font-size="11" text-anchor="end">450</text>
+<line x1="75" y1="129.0" x2="880" y2="129.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="133.0" fill="#a8a29e" font-size="11" text-anchor="end">600</text>
+<line x1="75" y1="75.0" x2="880" y2="75.0" stroke="rgba(239,231,218,0.12)" stroke-dasharray="3,3"/>
+<text x="65" y="79.0" fill="#a8a29e" font-size="11" text-anchor="end">750</text>
+<rect x="107.5" y="343.0" width="28" height="2.0" rx="4" fill="#e9b47c" opacity="0.92"/>
+<text x="121.5" y="337.0" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">2</text>
+<rect x="141.5" y="343.0" width="28" height="2.0" rx="4" fill="#4ade80" opacity="0.92"/>
+<text x="155.5" y="337.0" fill="#4ade80" font-size="11" font-weight="700" text-anchor="middle">1</text>
+<rect x="175.5" y="344.0" width="28" height="1.0" rx="4" fill="#60a5fa" opacity="0.92"/>
+<text x="189.5" y="338.0" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">0</text>
+<text x="155.5" y="367" fill="#fff8ec" font-size="13" font-weight="600" text-anchor="middle">Full Adder</text>
+<text x="155.5" y="383" fill="#a8a29e" font-size="11" text-anchor="middle">1-Bit Comb.</text>
+<rect x="268.5" y="97.0" width="28" height="248.0" rx="4" fill="#e9b47c" opacity="0.92"/>
+<text x="282.5" y="91.0" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">689</text>
+<rect x="302.5" y="298.2" width="28" height="46.8" rx="4" fill="#4ade80" opacity="0.92"/>
+<text x="316.5" y="292.2" fill="#4ade80" font-size="11" font-weight="700" text-anchor="middle">130</text>
+<rect x="336.5" y="272.6" width="28" height="72.4" rx="4" fill="#60a5fa" opacity="0.92"/>
+<text x="350.5" y="266.6" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">201</text>
+<text x="316.5" y="367" fill="#fff8ec" font-size="13" font-weight="600" text-anchor="middle">ALU V2</text>
+<text x="316.5" y="383" fill="#a8a29e" font-size="11" text-anchor="middle">Parallel+SPI</text>
+<rect x="429.5" y="141.6" width="28" height="203.4" rx="4" fill="#e9b47c" opacity="0.92"/>
+<text x="443.5" y="135.6" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">565</text>
+<rect x="463.5" y="311.2" width="28" height="33.8" rx="4" fill="#4ade80" opacity="0.92"/>
+<text x="477.5" y="305.2" fill="#4ade80" font-size="11" font-weight="700" text-anchor="middle">94</text>
+<rect x="497.5" y="268.3" width="28" height="76.7" rx="4" fill="#60a5fa" opacity="0.92"/>
+<text x="511.5" y="262.3" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">213</text>
+<text x="477.5" y="367" fill="#fff8ec" font-size="13" font-weight="600" text-anchor="middle">ALU V3</text>
+<text x="477.5" y="383" fill="#a8a29e" font-size="11" text-anchor="middle">8-Bit Serial</text>
+<rect x="590.5" y="161.8" width="28" height="183.2" rx="4" fill="#e9b47c" opacity="0.92"/>
+<text x="604.5" y="155.8" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">509</text>
+<rect x="624.5" y="314.0" width="28" height="31.0" rx="4" fill="#4ade80" opacity="0.92"/>
+<text x="638.5" y="308.0" fill="#4ade80" font-size="11" font-weight="700" text-anchor="middle">86</text>
+<rect x="658.5" y="266.9" width="28" height="78.1" rx="4" fill="#60a5fa" opacity="0.92"/>
+<text x="672.5" y="260.9" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">217</text>
+<text x="638.5" y="367" fill="#fff8ec" font-size="13" font-weight="600" text-anchor="middle">ALU V4</text>
+<text x="638.5" y="383" fill="#a8a29e" font-size="11" text-anchor="middle">1-Bit Serial</text>
+<rect x="751.5" y="262.6" width="28" height="82.4" rx="4" fill="#e9b47c" opacity="0.92"/>
+<text x="765.5" y="256.6" fill="#e9b47c" font-size="11" font-weight="700" text-anchor="middle">229</text>
+<rect x="785.5" y="330.2" width="28" height="14.8" rx="4" fill="#4ade80" opacity="0.92"/>
+<text x="799.5" y="324.2" fill="#4ade80" font-size="11" font-weight="700" text-anchor="middle">41</text>
+<rect x="819.5" y="326.6" width="28" height="18.4" rx="4" fill="#60a5fa" opacity="0.92"/>
+<text x="833.5" y="320.6" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle">51</text>
+<text x="799.5" y="367" fill="#fff8ec" font-size="13" font-weight="600" text-anchor="middle">ALU V5</text>
+<text x="799.5" y="383" fill="#a8a29e" font-size="11" text-anchor="middle">BRAM Slice</text>
+<rect x="763.5" y="389" width="72" height="18" rx="9" fill="rgba(233,180,124,0.18)" stroke="#e9b47c" stroke-width="1"/>
+<text x="799.5" y="402" fill="#e9b47c" font-size="10" font-weight="700" text-anchor="middle">+1× 4k BRAM</text>
+<rect x="650" y="82" width="230" height="58" rx="8" fill="rgba(74,222,128,0.10)" stroke="rgba(74,222,128,0.4)"/>
+<text x="664" y="102" fill="#4ade80" font-size="12" font-weight="700">V2 → V5 Optimization Gain</text>
+<text x="664" y="119" fill="#efe7da" font-size="11">−66.8% LUTs · −68.5% CLBs</text>
+<text x="664" y="133" fill="#efe7da" font-size="11">−74.6% Flip-Flops (201 → 51)</text>
+</svg>
